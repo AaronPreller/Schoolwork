@@ -1,0 +1,94 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.8 Chrome/140.0.7339.240 Electron/38.4.0 Safari/537.36" version="28.2.8">
+  <diagram name="Page-1" id="O52SFo6xkPTdCGqGIo32">
+    <mxGraphModel dx="1188" dy="716" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="fP7uCWUyv-z4PHzENeTw-1" target="fP7uCWUyv-z4PHzENeTw-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-1" value="Program Start" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="360" y="160" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-2" value="Program End" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="340" y="1290" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="fP7uCWUyv-z4PHzENeTw-3" target="fP7uCWUyv-z4PHzENeTw-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-3" value="Declare Variables:&lt;div&gt;laborCost: int(30$)&lt;br&gt;wholeSaleMats: int&lt;/div&gt;&lt;div&gt;projectedHours: int&lt;/div&gt;&lt;div&gt;totalCost: int&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="350" y="260" width="120" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="fP7uCWUyv-z4PHzENeTw-5" target="fP7uCWUyv-z4PHzENeTw-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-5" value="input projectedHours" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="380" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="fP7uCWUyv-z4PHzENeTw-8" target="fP7uCWUyv-z4PHzENeTw-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-8" value="Is projected hours 0?" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="350" y="460" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="fP7uCWUyv-z4PHzENeTw-10" target="fP7uCWUyv-z4PHzENeTw-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-10" value="no" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="470" y="590" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="fP7uCWUyv-z4PHzENeTw-11" target="fP7uCWUyv-z4PHzENeTw-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-11" value="yes" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="230" y="590" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.583;entryY=0.167;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="fP7uCWUyv-z4PHzENeTw-8" target="fP7uCWUyv-z4PHzENeTw-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-16" value="Display &quot;Progam Complete&quot;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="1210" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="fP7uCWUyv-z4PHzENeTw-16" target="fP7uCWUyv-z4PHzENeTw-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="fP7uCWUyv-z4PHzENeTw-20" target="fP7uCWUyv-z4PHzENeTw-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-20" value="Input projectedHours" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="460" y="760" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="fP7uCWUyv-z4PHzENeTw-21" target="fP7uCWUyv-z4PHzENeTw-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-21" value="Input wholesaleMats" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="460" y="900" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-27" value="Display&quot;Projected number of hours job will take: &quot;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="470" y="670" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="fP7uCWUyv-z4PHzENeTw-32" target="fP7uCWUyv-z4PHzENeTw-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-32" value="Display&quot;Wholesale price of materials to be used: &quot;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="820" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="fP7uCWUyv-z4PHzENeTw-38" target="fP7uCWUyv-z4PHzENeTw-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-38" value="totalCost = (laborCost * projectedHours) + (wholesaleMats &amp;amp; 1.2)" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="980" width="120" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.435;entryY=-0.058;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="fP7uCWUyv-z4PHzENeTw-27" target="fP7uCWUyv-z4PHzENeTw-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="fP7uCWUyv-z4PHzENeTw-47" target="fP7uCWUyv-z4PHzENeTw-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fP7uCWUyv-z4PHzENeTw-47" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Display &quot; Cost of the job&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;: $[totalCost]&quot;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="390" y="1100" width="210" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

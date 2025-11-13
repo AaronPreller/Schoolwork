@@ -1,0 +1,116 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.8 Chrome/140.0.7339.240 Electron/38.4.0 Safari/537.36" version="28.2.8">
+  <diagram name="Page-1" id="NCs7czvOH3nuLc0zU5vb">
+    <mxGraphModel dx="1426" dy="859" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="8btVdbaDvVHLPZ9run6e-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="8btVdbaDvVHLPZ9run6e-1" target="8btVdbaDvVHLPZ9run6e-17" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-1" value="Program start" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="260" y="110" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-2" value="Program end" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="360" y="1650" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.406;exitY=0.95;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="8btVdbaDvVHLPZ9run6e-3" target="8btVdbaDvVHLPZ9run6e-9" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="790" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-3" value="Input customerName" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="305" y="530" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="8btVdbaDvVHLPZ9run6e-6" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-6" value="Input numBathrooms" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="380" y="980" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-7" value="Input otherRooms" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="380" y="1120" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="8btVdbaDvVHLPZ9run6e-9" target="8btVdbaDvVHLPZ9run6e-11" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="950" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-9" value="is customerName &quot;ZZZZ&quot;?" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="325" y="660" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="YIoEdLAKUc2yvb2mcfDC-1" target="8btVdbaDvVHLPZ9run6e-6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-11" value="no" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="420" y="780" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="8btVdbaDvVHLPZ9run6e-12" target="8btVdbaDvVHLPZ9run6e-29" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-12" value="yes" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="270" y="780" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.463;entryY=0.088;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="8btVdbaDvVHLPZ9run6e-9" target="8btVdbaDvVHLPZ9run6e-12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-17" value="&lt;div&gt;Declare Variables&lt;/div&gt;&lt;div&gt;&amp;nbsp; - customerName: string&lt;/div&gt;&lt;div&gt;&amp;nbsp; - numBathrooms: integer&lt;/div&gt;&lt;div&gt;&amp;nbsp; - numOtherRooms: integer&lt;/div&gt;&lt;div&gt;&amp;nbsp; - serviceCharge: integer&lt;/div&gt;&lt;div&gt;-baseCharge: int(40$)&lt;/div&gt;&lt;div&gt;-bathroomCharge: int(15$)&lt;/div&gt;&lt;div&gt;-otherRoomCharge: int(10$)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="290" y="230" width="190" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="8btVdbaDvVHLPZ9run6e-20" target="8btVdbaDvVHLPZ9run6e-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-20" value="print &quot;Enter customers last name: &quot;&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="325" y="430" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" target="8btVdbaDvVHLPZ9run6e-7" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="1100" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-25" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" target="8btVdbaDvVHLPZ9run6e-6" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="940" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-29" value="Display &quot;Program Complete&quot;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="280" y="1540" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="8btVdbaDvVHLPZ9run6e-29" target="8btVdbaDvVHLPZ9run6e-2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-32" value="serviceCharge = baseCharge + (numBathrooms *&amp;nbsp; bathroomCharge) + (numOtherRooms * numOtherRooms)&amp;nbsp;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="330" y="1220" width="240" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-51" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Display &quot;Customer Name: [customerName]&lt;/div&gt;&lt;div&gt;Number of Bathrooms: [numBathrooms]&quot;&lt;/div&gt;&lt;div&gt;and &quot;Cost: $[bathroomCharge * numBathrooms]&quot;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;Number of Other Rooms: [numOtherRooms]&quot;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp;&quot;Cost: $[otherRoomCharge * numOtherRooms]&quot;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Total Service Charge: $[serviceCharge]&quot;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="300" y="1350" width="280" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.583;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="8btVdbaDvVHLPZ9run6e-17" target="8btVdbaDvVHLPZ9run6e-20" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.694;entryY=-0.017;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="8btVdbaDvVHLPZ9run6e-51" target="8btVdbaDvVHLPZ9run6e-29" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.539;entryY=-0.008;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="8btVdbaDvVHLPZ9run6e-32" target="8btVdbaDvVHLPZ9run6e-51" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8btVdbaDvVHLPZ9run6e-61" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.542;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="8btVdbaDvVHLPZ9run6e-7" target="8btVdbaDvVHLPZ9run6e-32" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YIoEdLAKUc2yvb2mcfDC-2" value="Display&quot;Enter number of other rooms to be cleaned: &quot;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="1040" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YIoEdLAKUc2yvb2mcfDC-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="8btVdbaDvVHLPZ9run6e-11" target="YIoEdLAKUc2yvb2mcfDC-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="860" as="sourcePoint" />
+            <mxPoint x="460" y="980" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YIoEdLAKUc2yvb2mcfDC-1" value="Display&quot;Enter number of bathrooms to be cleaned: &quot;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="900" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
